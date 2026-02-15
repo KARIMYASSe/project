@@ -1,0 +1,318 @@
+{
+  "students": [
+    {
+      "Id": 3,
+      "Name": "shimaa mahmoud",
+      "Position": "designer",
+      "Office": "ryiad",
+      "Age": 33,
+      "StartDate": "10-8-2027",
+      "Salary": 986544,
+      "id": "ec79"
+    },
+    {
+      "Id": 4,
+      "Name": "ismail hossam",
+      "Position": "programmer",
+      "Office": "aswan",
+      "Age": 43,
+      "StartDate": "23-1-2010",
+      "Salary": 345722,
+      "id": "c5fe"
+    },
+    {
+      "Id": 5,
+      "Name": "hossam nasr",
+      "Position": "senior engineer",
+      "Office": "alex",
+      "Age": 34,
+      "StartDate": "5-5-2033",
+      "Salary": 76540,
+      "id": "fe78"
+    },
+    {
+      "Id": 6,
+      "Name": "asmaa saleh",
+      "Position": "junior developer",
+      "Office": "paris",
+      "Age": 23,
+      "StartDate": "11-5-2014",
+      "Salary": 76324,
+      "id": "8d06"
+    },
+    {
+      "Id": 7,
+      "Name": "ahmed kamal",
+      "Position": "junior developer",
+      "Office": "matrouh",
+      "Age": 25,
+      "StartDate": "17-9-2018",
+      "Salary": 76598,
+      "id": "2cc8"
+    },
+    {
+      "Id": 8,
+      "Name": "moaz salem",
+      "Position": "office manager",
+      "Office": "sinai",
+      "Age": 44,
+      "StartDate": "14-7-2013",
+      "Salary": 23487,
+      "id": "f399"
+    },
+    {
+      "Id": 9,
+      "Name": "saleh shapan",
+      "Position": "android developer",
+      "Office": "Cairo",
+      "Age": 27,
+      "StartDate": "5-5-2012",
+      "Salary": 91274,
+      "id": "dce1"
+    },
+    {
+      "Id": 10,
+      "Name": "tarek mohamed",
+      "Position": "cyper security engineer",
+      "Office": "dubai",
+      "Age": 30,
+      "StartDate": "16-8-2015",
+      "Salary": 54981,
+      "id": "8bae"
+    },
+    {
+      "Id": 11,
+      "Name": "mohamed eprahem",
+      "Position": "product manager",
+      "Office": "damanhour",
+      "Age": 37,
+      "StartDate": "9-11-1999",
+      "Salary": 37013,
+      "id": "30c9"
+    },
+    {
+      "Id": 12,
+      "Name": "salwa mamdouh",
+      "Position": "secertary",
+      "Office": "Cairo",
+      "Age": 50,
+      "StartDate": "7-2-2002",
+      "Salary": 50000,
+      "id": "6610"
+    },
+    {
+      "Id": 13,
+      "Name": "nader ali",
+      "Position": "java developer",
+      "Office": "mansoura",
+      "Age": 39,
+      "StartDate": "2-1-2009",
+      "Salary": 50000,
+      "id": "6369"
+    },
+    {
+      "Id": 14,
+      "Name": "asem amr",
+      "Position": "devops engineer",
+      "Office": "qena",
+      "Age": 35,
+      "StartDate": "2-3-2003",
+      "Salary": 32658,
+      "id": "cd2c"
+    },
+    {
+      "Id": 15,
+      "Name": "omar ali",
+      "Position": "accountant",
+      "Office": "samanoud",
+      "Age": 28,
+      "StartDate": "3-2-2010",
+      "Salary": 45129,
+      "id": "7807"
+    },
+    {
+      "id": "c56b",
+      "Id": 16,
+      "Name": "omar ali",
+      "Position": "accountant",
+      "Office": "samanoud",
+      "Age": 28,
+      "StartDate": "3-2-2010",
+      "Salary": 45129
+    },
+    {
+      "id": "f0af",
+      "Id": 16,
+      "Name": "omar ali",
+      "Position": "accountant",
+      "Office": "samanoud",
+      "Age": 28,
+      "StartDate": "3-2-2010",
+      "Salary": 45129
+    },
+    {
+      "id": "5d94",
+      "Id": 16,
+      "Name": "omar ali",
+      "Position": "accountant",
+      "Office": "samanoud",
+      "Age": 28,
+      "StartDate": "3-2-2010",
+      "Salary": 45129
+    },
+    {
+      "id": "3915",
+      "Id": 16,
+      "Name": "omar ali",
+      "Position": "accountant",
+      "Office": "samanoud",
+      "Age": 28,
+      "StartDate": "3-2-2010",
+      "Salary": 45129
+    },
+    {
+      "id": "6ffc",
+      "Id": "20",
+      "Name": "hamed mohamed",
+      "Position": "frontend developer",
+      "Office": "santa",
+      "Age": "44",
+      "StartDate": "5-1-2019",
+      "Salary": "34098"
+    },
+    {
+      "id": "e1a6",
+      "Id": "80",
+      "Name": "karim",
+      "Position": "manaGER",
+      "Office": "ASD",
+      "Age": "25",
+      "StartDate": "2-1-2009",
+      "Salary": "5000"
+    },
+    {
+      "id": "4dc3",
+      "Id": "80",
+      "Name": "karim yasser",
+      "Position": "manaGER",
+      "Office": "ASD",
+      "Age": "25",
+      "StartDate": "2-1-2009",
+      "Salary": "5000"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "name": "python",
+      "instracdor": "Eslam Mahmoud",
+      "start_date": "21-08-2026",
+      "end_date": "21-10-2026"
+    },
+    {
+      "id": "2",
+      "name": "react",
+      "instracdor": "Eman",
+      "start_date": "22-08-2026",
+      "end_date": "22-10-2026"
+    },
+    {
+      "id": "3",
+      "name": "javascript",
+      "instracdor": "Ahmed Ali",
+      "start_date": "01-09-2026",
+      "end_date": "01-11-2026"
+    },
+    {
+      "id": "4",
+      "name": "nodejs",
+      "instracdor": "Mona Hassan",
+      "start_date": "05-09-2026",
+      "end_date": "05-11-2026"
+    },
+    {
+      "id": "5",
+      "name": "html",
+      "instracdor": "Sara Mostafa",
+      "start_date": "10-09-2026",
+      "end_date": "10-10-2026"
+    },
+    {
+      "id": "6",
+      "name": "css",
+      "instracdor": "Youssef Adel",
+      "start_date": "12-09-2026",
+      "end_date": "12-10-2026"
+    },
+    {
+      "id": "7",
+      "name": "sql",
+      "instracdor": "Hany Magdy",
+      "start_date": "15-09-2026",
+      "end_date": "15-11-2026"
+    },
+    {
+      "id": "8",
+      "name": "mongodb",
+      "instracdor": "Reem Nabil",
+      "start_date": "20-09-2026",
+      "end_date": "20-11-2026"
+    },
+    {
+      "id": "9",
+      "name": "typescript",
+      "instracdor": "Karim Salah",
+      "start_date": "25-09-2026",
+      "end_date": "25-11-2026"
+    },
+    {
+      "id": "10",
+      "name": "cybersecurity",
+      "instracdor": "Nour Ahmed",
+      "start_date": "01-10-2026",
+      "end_date": "01-12-2026"
+    },
+    {
+      "id": "11",
+      "name": "data science",
+      "instracdor": "Nasr Ahmed",
+      "start_date": "30-8-2026",
+      "end_date": "30-2-2027"
+    },
+    {
+      "id": "13",
+      "name": "CMA",
+      "instracdor": "mohamed",
+      "start_date": "20-9-2026",
+      "end_date": "30-8-2027"
+    },
+    {
+      "id": "14",
+      "name": "CMA",
+      "instracdor": "mohamed",
+      "start_date": "20-8-2026",
+      "end_date": "30-2-2027"
+    },
+    {
+      "id": "15",
+      "name": "data science",
+      "instracdor": "eslam mahmoud",
+      "start_date": "5-9-2026",
+      "end_date": "30-6-2027"
+    },
+    {
+      "id": "8",
+      "name": "paython",
+      "instracdor": "eslam mahmoud",
+      "start_date": "20-8-2026",
+      "end_date": "30-9-2027"
+    },
+    {
+      "id": "16",
+      "name": "Data Base",
+      "instracdor": "eslam mahmoud",
+      "start_date": "20-8-2026",
+      "end_date": "30-9-2027"
+    }
+  ]
+}

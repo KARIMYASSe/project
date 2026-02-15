@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(181, 176, 176);
+        }
+        #update{
+            position: relative;;
+     display: none;             
+    position: fixed;           
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    max-width: 800px;
+    height: 400px;
+    background-color: rgba(162, 129, 129, 0.992);
+    z-index: 1000;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.3);
+    }
+
+.table{
+  width: 100%;
+  margin-top: 25px;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.table th,
+.table td{
+  border: 2px solid #222;
+  padding: 10px 12px;
+  text-align: center;
+}
+
+    .table th{
+    background: #f2f2f2;
+    font-weight: 700;
+    }
+
+    .table tr:hover td{
+    background: #fafafa;
+    }
+
+    .table button{
+    padding: 6px 10px;
+    border: 1px solid #222;
+    border-radius: 6px;
+    cursor: pointer;
+    }
+
+        #title{
+            text-align: center;
+        }
+        input{
+            display: block;
+            margin: 10px;
+        }
+        .inp1,.inp2{
+            margin: 10px;
+            padding: 20px;
+            display: inline-block;
+        }
+        label{
+            display: inline;
+        }
+        tr{
+            border: 1px solid black;
+        }
+        th{
+            border: 1px solid black;
+            padding: 15px 0px;
+        }
+        .course_row,td{
+            border: 1px solid black;
+        }
+        #update_Course{
+            display: block;
+            width: 100%;
+            height: 40px;
+        }
+        #search{
+  padding: 8px 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  width: 250px;
+}
+.edit{
+    margin-right: 20px;
+}
+#add{
+    margin-top: 30px;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+}
+input{
+    padding: 8px 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  width: 250px;
+}
+.close{
+position: absolute;
+top: 1%;
+right: 1%;
+background-color: red;
+cursor: pointer
+}
+    </style>
+</head>
+<body>
+    <input type="text"  id="search" placeholder="search">
+    <button id="sort">sort</button>
+    <table class="table" style="margin-top: 25px;width: 100%;">
+        <tr style="background-color: blue;">
+            <th>course name</th>
+            <th>instracdor</th>
+            <th>start date</th>
+            <th>End date</th>
+            <th>Edit</th>
+            <th >Delete</th>
+        </tr>
+        <tbody id="tbody"></tbody>
+    </table>
+    <a href="./addCourse.html"><button id="add">add course</button></a>
+
+    <div id="update">
+        <h1 id="title">enter information about course</h1>
+    <form action="">
+        <div class="inp1">
+            <label for="id">ID</label>
+        <input type="text"  id="id">
+
+        <label for="name">course name</label>
+        <input type="text"  id="name">
+        <label for="ins">instracdor</label>
+        <input type="text"  id="ins">
+        </div>
+
+        <div class="inp2">
+            
+        <label for="start">start date</label>
+        <input type="text"  id="start">
+
+        <label for="end">End date</label>
+        <input type="text"  id="end">
+        </div>
+
+        <button id="update_Course">update course</button>
+        <button class="close">colse</button>
+    </form>
+    </div>
+    <script src="modules/course.js"></script>
+</body>
+</html>
